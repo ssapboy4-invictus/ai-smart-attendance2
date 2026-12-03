@@ -1,0 +1,8 @@
+
+streamlit
+opencv-contrib-python-headless
+numpy
+pandas
+streamlit-webrtc
+openpyxl
+Pillow
